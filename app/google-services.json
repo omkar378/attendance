@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "516668024754",
+    "project_id": "see-my-presence",
+    "storage_bucket": "see-my-presence.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:516668024754:android:9bc677f2ee3009d6bb66ab",
+        "android_client_info": {
+          "package_name": "com.example.seemypresenceapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9ZLt2ihBUC1wCIr4NGeg7QAROvSy55OQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
